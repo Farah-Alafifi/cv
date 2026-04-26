@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Farah Al-Afifi</title>
+    <style>
+        @page { size: A4; margin: 0; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; padding: 0; background-color: #f8fafc; 
+            color: #475569; 
+        }
+        
+        /* Header */
+        .header { background-color: #436681; color: white; padding: 45px 50px; display: flex; justify-content: space-between; align-items: center; position: relative; clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%); }
+        .header-left { width: 38%; text-align: left; }
+        .header-right { width: 38%; text-align: right; direction: rtl; }
+        .header-center { width: 20%; display: flex; justify-content: center; position: relative; z-index: 10; }
+        
+        .profile-img-container { 
+            width: 145px; height: 145px; border-radius: 50%; 
+            background-color: #f1f5f9; border: 4px solid white; 
+            overflow: hidden; display: flex; align-items: center; justify-content: center; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .profile-img-container img { 
+            width: 100%; height: 100%; object-fit: cover; 
+            image-rendering: -webkit-optimize-contrast;
+        }
+        .no-img-text { color: #64748b; font-size: 11pt; text-align: center; }
+
+        .name { font-size: 25pt; font-weight: bold; margin: 0; }
+        .title { font-size: 14pt; color: #cbd5e1; margin-top: 5px; }
+        .age-text { font-size: 11pt; background: rgba(255,255,255,0.15); padding: 3px 12px; border-radius: 12px; display: inline-block; margin-top: 8px; }
+
+        .contact-strip { background-color: #334155; color: white; padding: 12px 0; display: flex; justify-content: center; gap: 35px; font-size: 12pt; }
+
+        /* Main Container */
+        .container { max-width: 1000px; margin: 30px auto; padding: 0 40px; position: relative; }
+        .timeline-divider { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: #e2e8f0; transform: translateX(-50%); }
+
+        .section-row { display: flex; justify-content: space-between; margin-bottom: 50px; position: relative; }
+        .icon-marker { position: absolute; left: 50%; transform: translate(-50%, 0); width: 40px; height: 40px; background: #436681; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16pt; z-index: 5; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+
+        .column-en { width: 43%; text-align: left; }
+        .column-ar { width: 43%; text-align: right; direction: rtl; }
+
+        .label { display: inline-block; background-color: #7ba2b1; color: white; padding: 8px 18px; border-radius: 4px; font-weight: bold; margin-bottom: 15px; font-size: 13pt; }
+        .content-title { font-weight: bold; color: #334155; font-size: 14pt; margin-bottom: 6px; display: block; }
+        .content-text { font-size: 13pt; line-height: 1.6; color: #475569; }
+
+        /* Footer Grid الاحترافي */
+        .footer-grid { border-top: 2px solid #e2e8f0; padding-top: 30px; display: flex; flex-wrap: wrap; justify-content: space-around; text-align: center; margin-top: 40px; gap: 15px; padding-bottom: 40px; }
+        .node { width: 20%; min-width: 120px; }
+        .node-icon { font-size: 26pt; margin-bottom: 8px; display: block; }
+        .node-label { font-size: 11pt; font-weight: 600; color: #436681; }
+
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="header-left">
+        <div class="name">Farah Al-Afifi</div>
+        <div class="title">Computer Systems Engineer</div>
+        <div class="age-text">19 Years Old</div>
+    </div>
+    
+    <div class="header-center">
+        <div class="profile-img-container">
+            <img src="C:\Users\hp\Desktop\starter\wo.jpeg" alt="Farah">
+        </div>
+    </div>
+
+    <div class="header-right">
+        <div class="name">فرح محمد العفيفي</div>
+        <div class="title">هندسة أنظمة حاسوب</div>
+        <div class="age-text">العمر: 19 عاماً</div>
+    </div>
+</div>
+
+<div class="contact-strip">
+    <span>📍 غزة، فلسطين</span>
+    <span>📞 +972594040260</span>
+    <span>✉️ farahalafifi4@gmail.com</span>
+</div>
+
+<div class="container">
+    <div class="timeline-divider"></div>
+
+    <div class="section-row">
+        <div class="icon-marker">🎯</div>
+        <div class="column-en">
+            <div class="label">Personal Profile</div>
+            <p class="content-text">A Computer Systems Engineering student with a deep passion for programming logic and technical innovation. Aiming to merge technical skills with leadership to develop smart software solutions.</p>
+        </div>
+        <div class="column-ar">
+            <div class="label">الملف الشخصي</div>
+            <p class="content-text">طالبة هندسة أنظمة حاسوب أتميز بشغف عميق تجاه المنطق البرمجي والابتكار التقني. أمتلك مهارات قيادية تجلت في إدارة مشاريع تعليمية برمجية، وأهدف لدمج مهاراتي التقنية مع القيادة لتطوير حلول ذكية.</p>
+        </div>
+    </div>
+
+    <div class="section-row">
+        <div class="icon-marker">🎓</div>
+        <div class="column-en">
+            <div class="label">Education</div>
+            <span class="content-title">B.Sc. in Computer Systems Engineering</span>
+            <p class="content-text">Al-Azhar University | 2025 – Present<br>Current GPA: 96%</p>
+            <br>
+            <span class="content-title">High School - Scientific Stream</span>
+            <p class="content-text">GPA: 97% | 2024</p>
+        </div>
+        <div class="column-ar">
+            <div class="label">التعليم الأكاديمي</div>
+            <span class="content-title">بكالوريوس هندسة أنظمة الحاسوب</span>
+            <p class="content-text">جامعة الأزهر | 2025 – الحاضر<br>معدل تراكمي: 96%</p>
+            <br>
+            <span class="content-title">الثانوية العامة – الفرع العلمي</span>
+            <p class="content-text">معدل تميز 97% | 2024</p>
+        </div>
+    </div>
+
+    <div class="section-row">
+        <div class="icon-marker">💼</div>
+        <div class="column-en">
+            <div class="label">Experience & Projects</div>
+            <span class="content-title">STU Platform | Team Leader</span>
+            <p class="content-text">Leading a student team for software development and project management.</p>
+            <br>
+            <span class="content-title">Academic Support Initiative</span>
+            <p class="content-text">Providing technical summaries and simplifying complex programming concepts.</p>
+        </div>
+        <div class="column-ar">
+            <div class="label">الخبرات والمشاريع</div>
+            <span class="content-title">منصة STU التعليمية | قائدة فريق</span>
+            <p class="content-text">قيادة فريق عمل طلابي لتطوير منصة برمجية والإشراف على تنفيذ المهام التقنية.</p>
+            <br>
+            <span class="content-title">مبادرة الدعم الأكاديمي</span>
+            <p class="content-text">إطلاق مبادرة تطوعية لتبسيط المفاهيم البرمجية المعقدة عبر ملخصات شاملة.</p>
+        </div>
+    </div>
+
+    <div class="section-row">
+        <div class="icon-marker">🎨</div>
+        <div class="column-en">
+            <div class="label">Hobbies</div>
+            <p class="content-text">Drawing (Characters & Nature), Roller Skating, Swimming, and Tech Exploration.</p>
+        </div>
+        <div class="column-ar">
+            <div class="label">الهوايات</div>
+            <p class="content-text">رسم الشخصيات الكرتونية والطبيعة، السكيتنج بالعجلات، السباحة، ومتابعة التطور التقني.</p>
+        </div>
+    </div>
+
+    <div class="section-row">
+        <div class="icon-marker">🌐</div>
+        <div class="column-en">
+            <div class="label">Languages</div>
+            <p class="content-text"><b>Arabic:</b> Native<br><b>English:</b> Professional<br><b>Turkish:</b> Advanced (C1)</p>
+        </div>
+        <div class="column-ar">
+            <div class="label">اللغات</div>
+            <p class="content-text"><b>العربية:</b> اللغة الأم<br><b>الإنجليزية:</b> إتقان مهني<br><b>التركية:</b> مستوى متقدم (C1)</p>
+        </div>
+    </div>
+
+    <div class="footer-grid">
+        <div class="node">
+            <span class="node-icon">🏆</span>
+            <div class="node-label">Scratch Winner<br>الأول في سكراتش</div>
+        </div>
+        <div class="node">
+            <span class="node-icon">🎨</span>
+            <div class="node-label">Character Drawing<br>رسم الشخصيات</div>
+        </div>
+        <div class="node">
+            <span class="node-icon">💻</span>
+            <div class="node-label">C / Java / Web<br>لغات البرمجة</div>
+        </div>
+        <div class="node">
+            <span class="node-icon">🛼</span>
+            <div class="node-label">Roller Skating<br>السكيتنج بالعجلات</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
